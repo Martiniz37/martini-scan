@@ -1,0 +1,25 @@
+Martini Scan v23 - เครดิต / Credits
+
+พัฒนาโดย เสี่ยเฮง
+หน้าตาแอป การจับขอบกระดาษ การแต่งภาพ ตัวรวมรูป ตัวสร้าง PDF และ ZIP เขียนขึ้นใหม่สำหรับ Martini Scan
+
+ส่วนประกอบโอเพนซอร์สที่ฝังอยู่ใน index.html (ใช้งานออฟไลน์)
+- PDF.js (pdfjs-dist) - Mozilla - Apache License 2.0
+  https://github.com/mozilla/pdf.js
+- Tesseract.js และ tesseract.js-core - Apache License 2.0
+  https://github.com/naptha/tesseract.js
+  (แก้ไข worker เล็กน้อยให้โหลดข้อมูลภาษาที่ฝังในไฟล์)
+- Tesseract OCR - Apache License 2.0
+  https://github.com/tesseract-ocr/tesseract
+- ข้อมูลภาษา tessdata (tha, eng) - Apache License 2.0
+  https://github.com/naptha/tessdata
+- ฟอนต์ Noto Sans Thai - Google - SIL Open Font License 1.1
+- ฟอนต์ Sarabun - Cadson Demak - SIL Open Font License 1.1 (ดู OFL-Sarabun.txt)
+
+ข้อความสัญญาอนุญาต Apache License 2.0 ฉบับเต็มและประกาศลิขสิทธิ์ของแต่ละโครงการ
+อยู่ในคอมเมนต์ท้ายไฟล์ index.html
+
+AI ลบพื้นหลัง (โฟลเดอร์ ai)
+- ONNX Runtime Web 1.31.1 - Microsoft - MIT License (ดู ai/LICENSE-onnxruntime-web.txt)
+- โมเดล U-2-Netp (U-2-Net) - Xuebin Qin และคณะ - Apache License 2.0 (ดู ai/LICENSE-U2Netp-Apache-2.0.txt, ai/NOTICE-models.txt)
+- โมเดล IS-Net / DIS (โหมดลบพื้นหลังแบบละเอียด) - Xuebin Qin และคณะ - ระบุสัญญาอนุญาต MIT ในแพ็กเกจที่นำมา (ดู ai/NOTICE-models.txt)

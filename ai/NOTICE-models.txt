@@ -1,0 +1,15 @@
+AI models used by Martini Scan background removal
+
+U-2-Netp (ai/u2netp.js holds u2netp.onnx encoded as base64)
+- Original project: https://github.com/xuebinqin/U-2-Net
+- Authors: Xuebin Qin, Zichen Zhang, Chenyang Huang, Masood Dehghan, Osmar R. Zaiane, Martin Jagersand
+- License: Apache License 2.0 (see LICENSE-U2Netp-Apache-2.0.txt)
+- The ONNX file was taken from the npm package @planby-tech/rmbg-webgpu 0.2.1, which redistributes
+  the rembg release artifact https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx
+
+IS-Net / DIS, small quantized version (ai/isnet.js holds isnet.onnx encoded as base64; the website serves ai/isnet.onnx)
+- Original project: https://github.com/xuebinqin/DIS (Highly Accurate Dichotomous Image Segmentation)
+- Authors: Xuebin Qin, Hang Dai, Xiaobin Hu, Deng-Ping Fan, Ling Shao, Luc Van Gool
+- The ONNX file is the "small" model data shipped in the npm package @imgly/background-removal-node 1.4.5,
+  reassembled from its chunks. That package's ThirdPartyLicenses.json lists the ISNET model as MIT (source: the DIS repository).
+  Only the model data is used; none of that package's own code (AGPL-3.0) is included in Martini Scan.
